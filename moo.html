@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desh40</title>
+    <meta name="description" content="A simple web project">
+    <link rel="stylesheet" href="moo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ✅ navbar جوه الـ body -->
+    <nav>
+        <ul class="navbar fade-in">
+            <li><a href="https://teal-halimeda-54.tiiny.site" target="_blank">Education Paths</a></li>
+            <li><a href="project contact.html" target="_blank">Contact</a></li>
+            <li><a href="https://www.instagram.com/him3.110?igsh=ZHR1aGM0dGNjbHl4" target="_blank">Instagram</a></li>
+            <li><a href="https://www.facebook.com/share/1AF9v2VR7x/" target="_blank">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/@useeeeer_etis?_t=ZS-8zEJ4KvoSAs&_r=1" target="_blank">Tiktok</a></li>
+            <li><a href="https://ivory-amelina-87.tiiny.site" target="_blank">Education Paths</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="fade-in">Start Before Programming</h1>
+    <h2 class="fade-in"><strong>Programming information that will help you in the beginning</strong></h2>
+
+    <div class="images-row fade-in">
+        <img src="./imgs/IMG_20250827_194943.jpg" alt="Programming Basics"
+            class="responsive">
+        <img src="./imgs/IMG_20250827_195022.jpg" alt="Programming Basics" class="moo">
+    </div>
+
+<section class="fade-in">
+    <h2 class="fundamentals-title">Programming Fundamentals</h2>
+<p class="code-bookss">
+    Scroll down and you will find useful information
+</p>
+
+
+
+
+        <ul class="fundamentals">
+            <li><strong>Understanding Computers & Operating Systems:</strong> Learn how computers work (hardware vs
+                software) and get familiar with operating systems like Windows, Linux, and macOS.</li>
+            <li><strong>Problem-Solving & Logical Thinking:</strong> Practice breaking problems into smaller steps and
+                thinking in algorithms.</li>
+            <li><strong>Programming Languages Basics:</strong> Understand syntax, variables, data types, and operators.
+            </li>
+            <li><strong>Control Structures:</strong> Use conditional statements (<code>if</code>, <code>else</code>) and
+                loops (<code>for</code>, <code>while</code>).</li>
+            <li><strong>Functions:</strong> Write reusable blocks of code with parameters and return values.</li>
+            <li><strong>Data Structures:</strong> Work with arrays, strings, and basic dictionaries/maps.</li>
+            <li><strong>Input & Output:</strong> Take input from users and display output on the screen.</li>
+            <li><strong>Debugging & Error Handling:</strong> Learn how to find and fix mistakes (bugs) and understand
+                error messages.</li>
+            <li><strong>Object-Oriented Programming (OOP):</strong> Introduction to classes, objects, encapsulation,
+                inheritance, and polymorphism.</li>
+            <li><strong>Version Control & Collaboration:</strong> Basics of Git and GitHub, and the importance of
+                teamwork in coding.</li>
+            <li><strong>Practical Projects:</strong> Start with small projects like a calculator, to-do list, or a
+                simple website. Learn by building, not just reading.</li>
+        </ul>
+    </section>
+
+    <!-- ✅ الفيديو playable + جاهز للأنيميشن -->
+    <section class="video-section fade-in">
+        <h2 class="oppo">
+My YouTube Mentor</h2>
+        <div class="video-card shine">
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/6QAELgirvjs" title="YouTube video" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <h3>The video that helped me start programming</h3>
+                <p>A helpful YouTube tutorial that guided me through the basics.</p>
+                <a class="btn-watch" href="https://youtu.be/6QAELgirvjs?si=kYApXYra5N6sgFS6" target="_blank"
+                    rel="noopener">Watch on YouTube</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const faders = document.querySelectorAll('.fade-in');
+
+            const appearOptions = {
+                threshold: 0.2, // يبدأ يظهر لما 20% منه تبان
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const appearOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    entry.target.classList.add('appear');
+                    observer.unobserve(entry.target);
+                });
+            }, appearOptions);
+
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
